@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "satellite-tracker"
+dynamic = ["version"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+satellite-tracker = "satellite_tracker.__main__:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "satellite_tracker.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

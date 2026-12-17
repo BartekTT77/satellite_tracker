@@ -1,1 +1,1 @@
-# satellite_tracker
+tu bedzie fajny opis, ale jeszcze nie teraz
